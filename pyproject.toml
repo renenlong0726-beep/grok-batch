@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-batch"
+version = "0.1.0"
+description = "Batch processing with the Grok API (xAI): translate, summarize, or custom prompts over a file. Zero dependencies."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "renenlong0726-beep"}]
+
+[project.scripts]
+grokbatch = "grokbatch.__main__:main"
+
+[tool.setuptools]
+packages = ["grokbatch"]
